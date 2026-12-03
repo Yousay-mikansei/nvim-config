@@ -1,5 +1,10 @@
 return {
-  { "catppuccin/nvim", name = "catppuccin", lazy = true },
+  {
+    "catppuccin/nvim",
+    name = "catppuccin",
+    lazy = true,
+    opts = { flavour = "macchiato" },
+  },
   { "rebelot/kanagawa.nvim", lazy = true },
   { "ellisonleao/gruvbox.nvim", lazy = true },
   { "rose-pine/neovim", name = "rose-pine", lazy = true },
