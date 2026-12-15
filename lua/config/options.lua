@@ -11,4 +11,7 @@ if vim.g.neovide then
   vim.g.neovide_cursor_vfx_particle_lifetime = 1.0
   vim.g.neovide_cursor_vfx_particle_speed = 1.5
   vim.g.neovide_cursor_vfx_mode = "wireframe"
+
+  vim.g.terminal_color_4 = "#8aadf4"
+  vim.g.terminal_color_12 = "#b7d0ff"
 end
